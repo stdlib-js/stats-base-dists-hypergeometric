@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-08)
+## Unreleased (2026-12-19)
 
 <section class="features">
 
@@ -47,6 +47,8 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`c52617d`](https://github.com/stdlib-js/stdlib/commit/c52617dcef8201e0b42666576f741ec124f840c9) - **bench:** refactor random number generation in `stats/base/dists/hypergeometric/mode` [(#17293)](https://github.com/stdlib-js/stdlib/pull/17293) _(by naman goyal)_
+-   [`7e0af58`](https://github.com/stdlib-js/stdlib/commit/7e0af585e61692ec8e8f6da8d3da3edd2cf7e92c) - **docs:** clean-up [(#16642)](https://github.com/stdlib-js/stdlib/pull/16642) _(by Philipp Burckhardt)_
 -   [`7349dff`](https://github.com/stdlib-js/stdlib/commit/7349dffeddd90289879f06e70acc1be8544af75b) - **style:** add missing whitespace [(#16507)](https://github.com/stdlib-js/stdlib/pull/16507) _(by Philipp Burckhardt)_
 -   [`7665af9`](https://github.com/stdlib-js/stdlib/commit/7665af97d39b47c3e23a484a3a0cd6582fc908df) - **test:** migrate `stats/base/dists/hypergeometric/cdf` to ULP-based assertions [(#15693)](https://github.com/stdlib-js/stdlib/pull/15693) _(by Athan Reines)_
 -   [`a8b5b2e`](https://github.com/stdlib-js/stdlib/commit/a8b5b2e64e530482b2d9976a4fe1d0a43f461c5d) - **test:** migrate `stats/base/dists/hypergeometric/kurtosis` to ULP-based assertions [(#15679)](https://github.com/stdlib-js/stdlib/pull/15679) _(by Athan Reines)_
@@ -81,7 +83,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 6 people contributed to this release. Thank you to the following contributors:
+A total of 7 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Neeraj Pathak
@@ -89,6 +91,7 @@ A total of 6 people contributed to this release. Thank you to the following cont
 -   Philipp Burckhardt
 -   Vishal Gaikwad
 -   Vishal..
+-   naman goyal
 
 </section>
 
